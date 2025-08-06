@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReAnchor Landing Page</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* 마지막 이미지가 고정 배너에 가려지지 않도록 본문 아래에 공간을 만듭니다. */
+            padding-bottom: 80px; 
+        }
+        img {
+            display: block;
+            width: 100%;
+        }
+        .footer-banner {
+            /* 배너를 화면 하단에 고정 */
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+
+            background-color: #a32035;
+            z-index: 100;
+
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+        
+        /* 배너 안의 링크 스타일 */
+        .footer-banner a {
+            display: block; /* 링크가 배너 전체를 덮도록 설정 */
+            padding: 20px 10px;
+            color: #ffffff;
+            text-decoration: none; /* 링크 밑줄 제거 */
+            font-size: 16px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        @keyframes heartbeat {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 이미지 파일 이름이 정확해야 합니다! -->
+    <img src="ReAnchor_web_01.jpg" alt="ReAnchor Image 1">
+    <img src="ReAnchor_web_02.jpg" alt="ReAnchor Image 2">
+    <img src="ReAnchor_web_03.jpg" alt="ReAnchor Image 3">
+    <img src="ReAnchor_web_04.jpg" alt="ReAnchor Image 4">
+    <img src="ReAnchor_web_05.jpg" alt="ReAnchor Image 5">
+    <img src="ReAnchor_web_06.jpg" alt="ReAnchor Image 6">
+    <img src="ReAnchor_web_07.jpg" alt="ReAnchor Image 7">
+    <img src="ReAnchor_web_20250702_108.jpg" alt="ReAnchor Image 8">
+    <img src="ReAnchor_web_2025070209.jpg" alt="ReAnchor Image 9">
+
+    <!-- 배너를 클릭하면 카카오톡 채널로 이동합니다 -->
+    <div class="footer-banner">
+        <a href="http://pf.kakao.com/_eTyqn/chat" target="_blank" rel="noopener noreferrer">
+            카카오톡 상담바로가기
+        </a>
+    </div>
+
+</body>
+</html>
